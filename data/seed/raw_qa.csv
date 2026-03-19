@@ -1,0 +1,5 @@
+text,intent,head,relation,tail
+变压器过载导致跳闸怎么处理,故障处置,变压器,CAUSES,跳闸
+线路短路后保护装置动作流程,故障处置,线路,TRIGGERS,保护装置动作
+开关拒动应急处置步骤,应急预案,开关,RELATED_TO,应急处置预案
+保护装置误动作如何排查,故障排查,保护装置,RELATED_TO,误动作排查
